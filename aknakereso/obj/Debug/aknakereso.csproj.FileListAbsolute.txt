@@ -1,0 +1,28 @@
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\bin\Debug\aknakereso.exe.config
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\bin\Debug\aknakereso.exe
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\bin\Debug\aknakereso.pdb
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.Properties.Resources.resources
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.exe
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.pdb
+C:\Users\Admin\OneDrive - Bajai SZC Türr István Technikum\Otthoni\programok\C#\aknakereso\aknakereso\obj\Debug\aknakereso.exe.config
+H:\Documents\C#\aknakereso\aknakereso\bin\Debug\aknakereso.exe.config
+H:\Documents\C#\aknakereso\aknakereso\bin\Debug\aknakereso.exe
+H:\Documents\C#\aknakereso\aknakereso\bin\Debug\aknakereso.pdb
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.AssemblyReference.cache
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.Properties.Resources.resources
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.GenerateResource.cache
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.CoreCompileInputs.cache
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.exe
+H:\Documents\C#\aknakereso\aknakereso\obj\Debug\aknakereso.pdb
+D:\AÁ\aknakereso\aknakereso\bin\Debug\aknakereso.exe.config
+D:\AÁ\aknakereso\aknakereso\bin\Debug\aknakereso.exe
+D:\AÁ\aknakereso\aknakereso\bin\Debug\aknakereso.pdb
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.AssemblyReference.cache
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.Properties.Resources.resources
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.GenerateResource.cache
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.csproj.CoreCompileInputs.cache
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.exe
+D:\AÁ\aknakereso\aknakereso\obj\Debug\aknakereso.pdb
